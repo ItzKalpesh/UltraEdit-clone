@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraEdit</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    .navbar{
+       display: flex;
+       width: 100%;
+       /* align-items: center;
+       justify-content: center; */
+       padding: 21px 330px ;
+       border: 1px solid white;
+       align-items: center;
+       column-gap: 50px;
+       font-family: 'Inter', sans-serif;
+    }
+    /* first (logo) section */
+    .logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .tag{
+        padding-left: 120px;
+        margin-top: -14px;
+        font-size: 12px;
+        font-weight: 600;  
+    }
+
+    /* middle navbar section */
+    .middle{
+        display: flex;
+        column-gap: 50px;
+        margin-left: 65px;
+        justify-content: center;
+        font-weight: 300;
+    }
+    .arrow{
+        position: relative;
+        top: 4px;
+        right: 3px;
+        cursor: pointer;
+    }
+    /* right navbar section */
+    .right{
+        display: flex;
+        column-gap: 30px;
+        margin-left: 165px;
+    }
+    .globe{
+        display: flex;
+        margin-right: -20px;
+        margin-top: 10px;
+    }
+    .eng{
+        margin-top: 10px;
+    }
+    .search{
+        margin-top: 12px;
+    }
+    .buynow{
+        border: 2.9px solid black;
+        padding: 10px;
+        width: 5vw;
+        text-align: center;
+        font-weight: 700;
+        color: black;
+        
+    }
+    /* Main content */
+    .main{
+        display: flex;
+        margin-left: 520px;
+        margin-top: 56px;
+        font-size: 48px;
+        column-gap: 12px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #ei{
+        font-weight: 700;
+    }
+    #rvws{
+        height: 3.3vh;
+        margin-left: 12px;
+        margin-top: 18px;
+    }
+    .sub{
+        display: flex;
+        /* justify-content: center; */
+        margin-left: 480px;
+        margin-top: 40px;
+        text-align: center;
+        line-height:32px;
+        font-size: 23px;
+        font-family: 'Inter', sans-serif;
+        letter-spacing: 0.3px;
+        font-weight: 700px   
+    }
+    /* Button */
+    .butt{
+        border: 1px solid rgb(46, 183, 229);
+        background-color: #00b6dd;
+        border-radius: 5px;
+        width: 14.9vw;
+        height: 4.2vh;
+        text-align: center;
+        align-content: center;
+        margin-left: 794px;
+        margin-top: 29px;
+        font-family: "Open Sans", Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        padding: 3px;
+        letter-spacing: 0px;
+    }
+</style>
+<body>
+    <header>
+    <div class="navbar">
+      <div class="logo">
+        <a href="https://www.ultraedit.com/"><img src="Uedit.png" width="194vw"></a>
+        <div class="tag">by Embarcadero</div>
+      </div>    
+
+      <div class="middle">
+        <div class="nav prod">Products <img class="arrow" src="down-arrow-5-svgrepo-com.svg" width="20px"></div>
+        <div class="nav price">Pricing <img class="arrow" src="down-arrow-5-svgrepo-com.svg" width="20px"></div>
+        <div class="nav res">Resources <img class="arrow" src="down-arrow-5-svgrepo-com.svg" width="20px"></div>
+        <div class="nav comp">Our Company <img class="arrow" src="down-arrow-5-svgrepo-com.svg" width="20px"></div>
+      </div>
+ 
+      <div class="right">
+        <a style="text-decoration: none;" href="https://www.ultraedit.com/pricing/"><div class="nav buynow">BUY NOW</div></a>
+        <div class="nav fas fa-globe globe"></div>
+        <div class="nav eng">English</div>
+        <div class="nav fas fa-search search"></div>
+      </div>  
+    </header>
+
+    <div class="main">Download <div id="ei">UltraEdit</div>for Windows
+    <a href="https://www.g2.com/products/ultraedit/reviews"><img id="rvws" src="reviews.png"></a>
+    </div>
+    <div class="sub">Download and try UltraEdit before you buy it! This download includes the full Windows 
+        <br>version of the text editor.</div>
+    
+    <div class="butt"><a style="color: white; text-decoration: none; font-weight: 640;" href="https://www.ultraedit.com/downloads/uex-thank-you/">DOWNLOAD MAC OR LINUX VERSION</a></div>
+    
+</body>
+</html>
